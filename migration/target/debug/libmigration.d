@@ -1,0 +1,1 @@
+/home/mentor/Pictures/oval/note-back/migration/target/debug/libmigration.rlib: /home/mentor/Pictures/oval/note-back/migration/src/lib.rs /home/mentor/Pictures/oval/note-back/migration/src/m20251218_061234_create_table_notes.rs

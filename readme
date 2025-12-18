@@ -1,0 +1,1 @@
+DATABASE_URL=sqlite:///home/mentor/note.db?mode=rwc sea-orm-cli migrate up
